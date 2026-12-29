@@ -19,3 +19,4 @@ Silakan buka *issue* atau kirim *pull request* untuk perbaikan.
 ## Lisensi
 
 MIT License.
+
